@@ -1,0 +1,14 @@
+D:\IGD\staticmethod\bin\Debug\net10.0\staticmethod.exe
+D:\IGD\staticmethod\bin\Debug\net10.0\staticmethod.deps.json
+D:\IGD\staticmethod\bin\Debug\net10.0\staticmethod.runtimeconfig.json
+D:\IGD\staticmethod\bin\Debug\net10.0\staticmethod.dll
+D:\IGD\staticmethod\bin\Debug\net10.0\staticmethod.pdb
+D:\IGD\staticmethod\obj\Debug\net10.0\staticmethod.GeneratedMSBuildEditorConfig.editorconfig
+D:\IGD\staticmethod\obj\Debug\net10.0\staticmethod.AssemblyInfoInputs.cache
+D:\IGD\staticmethod\obj\Debug\net10.0\staticmethod.AssemblyInfo.cs
+D:\IGD\staticmethod\obj\Debug\net10.0\staticmethod.csproj.CoreCompileInputs.cache
+D:\IGD\staticmethod\obj\Debug\net10.0\staticmethod.dll
+D:\IGD\staticmethod\obj\Debug\net10.0\refint\staticmethod.dll
+D:\IGD\staticmethod\obj\Debug\net10.0\staticmethod.pdb
+D:\IGD\staticmethod\obj\Debug\net10.0\staticmethod.genruntimeconfig.cache
+D:\IGD\staticmethod\obj\Debug\net10.0\ref\staticmethod.dll
